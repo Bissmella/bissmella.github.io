@@ -26,7 +26,10 @@ My research includes a **peer-reviewed journal publication**, an **ICIP 2024 ora
 ### 1. Unified sequence parallelism implementation for HF diffusers
 [PR link](https://github.com/huggingface/diffusers/pull/12693)
 
-### 2. Vectorized IoU computation for PerceptionMetrics library
+### 2. Modular decorator inheritance fix in HF Transformers
+[PR link](https://github.com/huggingface/transformers/pull/46440)
+
+### 3. Vectorized IoU computation for PerceptionMetrics library
 [PR link](https://github.com/JdeRobot/PerceptionMetrics/pull/398)
 
 ## Selected Projects
