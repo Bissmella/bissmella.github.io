@@ -45,20 +45,7 @@ Explored:
 
 ---
 
-### 2. Real-time Meeting Copilot
-A production-style meeting assistant combining speech-to-text inference, LLM inference, and vector search for live transcription and interactive Q&A.  
-[code](https://github.com/Bissmella/meeting_assistant)
-
-<div style="text-align: center;">
-  <video width="480" controls>
-    <source src="/files/meeting_copilot_demo.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-</div>
-
----
-
-### 3. Minimalist voice-assistant implementation:
+### 2. Minimalist voice-assistant implementation:
 A minimialist implementation for a voice AI chatbot with low latency, and some simple tool calling implementaiton for LLM.
 [code](https://github.com/Bissmella/voice_assistant)
 
@@ -68,19 +55,19 @@ A minimialist implementation for a voice AI chatbot with low latency, and some s
 
 
 
-### 4. Curiosity-Driven RL for LLMs
+### 3. Curiosity-Driven RL for LLMs
 Designed a curiosity-based exploration framework using action-level novelty and sequence-level novelty via a T5-based temporal predictor.  
 [code](https://github.com/Bissmella/LLM-curiosity-RL)
 
 ---
 
-### 5. PnP-Flow: Plug-and-Play Image Restoration with Flow Matching
+### 4. PnP-Flow: Plug-and-Play Image Restoration with Flow Matching
 Trained a 2D Flow Matching model and integrated it into a plug-and-play restoration algorithm.  
 [code](https://github.com/Bissmella/PnP-FM) · [report](/files/PnP_FM-report.pdf)
 
 ---
 
-### 6. Fine-tuning LLaMA-2 on Personal Chats
+### 5. Fine-tuning LLaMA-2 on Personal Chats
 End-to-end pipeline for fine-tuning LLaMA-2 on user-specific chat data using free Colab GPU.  
 [code](https://github.com/Bissmella/FineTune_llama_on_chat_data)
 
